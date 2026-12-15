@@ -45,10 +45,9 @@ Portfólio: [cauakarach.vercel.app](https://cauakarach.vercel.app)
 #### 💼 Trajetória
 
 **Analista de Desenvolvimento de Sistemas** · Tributech Gestão Pública · ago/2026 – atual
-- Integração da base imobiliária de municípios a partir da API do sistema tributário: extração paginada, tratamento, deduplicação de pessoas por CPF/CNPJ e carga em PostgreSQL/PostGIS, com autoconferência automatizada antes da entrega.
-- Devolução dos dados de recadastramento para os sistemas tributários, em Python.
-- Gerador de Relatórios (Java/Spring Boot, Angular): usuários de banco com menor privilégio em cerca de 60 bases municipais, aplicados por um script idempotente e testado em container.
-- Evolução do cadastro de edificações no SIG e mapeamento da destinação de lotes para o padrão nacional (SINTER).
+- Integrações de dados entre sistemas municipais, com Python, SQL e PostgreSQL/PostGIS.
+- Contribuo em projetos da empresa (Java/Spring Boot, Angular e Python) com correção de bugs, melhorias, testes e code review.
+- Uso agentes de IA no fluxo de desenvolvimento, para planejar, implementar e revisar mudanças.
 
 **Estagiário de Suporte** · Tributech Gestão Pública · abr/2026 – ago/2026
 - Scripts SQL de criação e atualização de dados em PostgreSQL, manutenção de camadas no QGIS e GeoServer e migração de dados entre sistemas.
