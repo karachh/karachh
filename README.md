@@ -5,7 +5,7 @@ Analista de Desenvolvimento de Sistemas na **Tributech Gestão Pública** e estu
 Portfólio: [cauakarach.vercel.app](https://cauakarach.vercel.app)
 
 - Construo integrações de dados entre sistemas tributários municipais e um SIG: extração por API, tratamento, validação e carga em PostgreSQL/PostGIS.
-- Desenvolvo em Java (Spring Boot) e Angular, escrevo SQL avançado com dados georreferenciados e automatizo rotinas com Python.
+- Começando a desenvolver em Java (Spring Boot) e Angular, escrevo SQL avançado com dados georreferenciados e automatizo rotinas com Python.
 - Uso IA como parte do processo de engenharia: montei um [ecossistema de agentes no Claude Code](https://github.com/karachh/claude-code-ecosystem), com skills, servidor MCP e hooks de segurança, que uso no trabalho todos os dias.
 - Tenho noções de cibersegurança, com dois cursos da Google sobre o tema e conhecimento de ISO 27001.
 - Contato: [LinkedIn](https://www.linkedin.com/in/cauakarach/) · karachbr@gmail.com
@@ -21,9 +21,6 @@ Portfólio: [cauakarach.vercel.app](https://cauakarach.vercel.app)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/-PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
@@ -39,6 +36,9 @@ Portfólio: [cauakarach.vercel.app](https://cauakarach.vercel.app)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/-CSS-663399?style=flat-square&logo=css&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 
 ---
 
@@ -50,8 +50,10 @@ Portfólio: [cauakarach.vercel.app](https://cauakarach.vercel.app)
 - Uso agentes de IA no fluxo de desenvolvimento, para planejar, implementar e revisar mudanças.
 
 **Estagiário de Suporte** · Tributech Gestão Pública · abr/2026 – ago/2026
-- Scripts SQL de criação e atualização de dados em PostgreSQL, manutenção de camadas no QGIS e GeoServer e migração de dados entre sistemas.
-- Automatizei a geração de views, que era feita uma a uma à mão, para rodar em lote numa única execução.
+- Desenvolvo scripts SQL para criação e atualização de dados em banco PostgreSQL, dando suporte a operações de SIG (Sistema de Informação Geográfica).
+- Realizo manutenção de mapas e camadas geográficas utilizando QGIS e GeoServer.
+- Executo migração de dados entre sistemas via integrador interno, garantindo consistência das bases.
+- Automatizei a geração de views, que era feita uma a uma com edição manual de nome e idkey, para rodar em lote numa única execução, reduzindo tempo e risco de erro.
 
 **Estagiário de Atendimento ao Cliente** · Publisoft · jul/2025 – mar/2026
 
@@ -76,7 +78,7 @@ PWA offline que reúne meus estudos em módulos, com progresso por etapa e o roa
 `Tecnologias: React, TypeScript, Tailwind, IndexedDB`
 
 **[CineTrack](https://github.com/brunovfelix/cinetrack_progweb_UEM)**
-*Em desenvolvimento.* Catálogo de filmes com busca, filtro por status, nota e comentário. Projeto em dupla com [@brunovfelix](https://github.com/brunovfelix) na disciplina de Programação Web da UEM: começou em HTML, CSS e JavaScript puro e foi migrado para React.
+Catálogo de filmes com busca, filtro por status, nota e comentário. Projeto em dupla com [@brunovfelix](https://github.com/brunovfelix) na disciplina de Programação Web da UEM: começou em HTML, CSS e JavaScript puro e foi migrado para React.
 `Tecnologias: HTML, CSS, JavaScript, React, Vite`
 
 ---
