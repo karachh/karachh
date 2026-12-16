@@ -5,7 +5,7 @@ Analista de Desenvolvimento de Sistemas na **Tributech Gestão Pública** e estu
 Portfólio: [cauakarach.vercel.app](https://cauakarach.vercel.app)
 
 - Construo integrações de dados entre sistemas tributários municipais e um SIG: extração por API, tratamento, validação e carga em PostgreSQL/PostGIS.
-- Começando a desenvolver em Java (Spring Boot) e Angular, escrevo SQL avançado com dados georreferenciados e automatizo rotinas com Python.
+- Começando a desenvolver em Java (Spring Boot) e Angular, e escrevo SQL avançado com dados georreferenciados e automatizo rotinas com Python.
 - Uso IA como parte do processo de engenharia: montei um [ecossistema de agentes no Claude Code](https://github.com/karachh/claude-code-ecosystem), com skills, servidor MCP e hooks de segurança, que uso no trabalho todos os dias.
 - Tenho noções de cibersegurança, com dois cursos da Google sobre o tema e conhecimento de ISO 27001.
 - Contato: [LinkedIn](https://www.linkedin.com/in/cauakarach/) · karachbr@gmail.com
