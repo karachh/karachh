@@ -55,7 +55,7 @@ Portfólio: [cauakarach.vercel.app](https://cauakarach.vercel.app)
 - Executo migração de dados entre sistemas via integrador interno, garantindo consistência das bases.
 - Automatizei a geração de views, que era feita uma a uma com edição manual de nome e idkey, para rodar em lote numa única execução, reduzindo tempo e risco de erro.
 
-**Estagiário de Atendimento ao Cliente** · Publisoft · jul/2025 – mar/2026
+**Estagiário de Atendimento ao Cliente** · Publisoft · jun/2025 – mar/2026
 
 ---
 
